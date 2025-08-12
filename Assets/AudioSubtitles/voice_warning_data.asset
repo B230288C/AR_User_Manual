@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89eec3262b3d8be489184aea42024ef6, type: 3}
+  m_Name: voice_warning_data
+  m_EditorClassIdentifier: 
+  localizedSubtitles:
+  - language: 0
+    audioClip: {fileID: 8300000, guid: 19ba33b7f03fd8b469fd2e072b87c69d, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 15.4
+      content: 1. This appliance is not suitable for children, elderly, or individuals
+        with limited physical, sensory, or mental capabilities, unless supervised
+        or instructed by someone responsible for their safety. Do not allow children
+        to play with the appliance.\n
+    - startTime: 15.5
+      endTime: 22.9
+      content: 2. Before plugging in, ensure the voltage of the product matches your
+        power source, and always use a properly grounded socket.\n
+    - startTime: 23
+      endTime: 29.9
+      content: 3. Place the appliance on a flat and stable surface. Do not place
+        it directly over a flame.\n
+    - startTime: 30
+      endTime: 35.9
+      content: 4. When not in use, store the appliance in a dry and ventilated place
+        to avoid moisture damage.\n
+    - startTime: 36
+      endTime: 44.7
+      content: 5. During use, the inner pot and outer body will become hot. Keep
+        hands and face away from steam outlets to avoid burns.\n
+    - startTime: 44.8
+      endTime: 55.4
+      content: 6. After use, place the cooker on a heat-resistant and stable surface.
+        Do not place it on soft or non-heat-resistant items like plastic tablecloths
+        or carpets.\n
+    - startTime: 55.5
+      endTime: 64.9
+      content: 7. The heating plate may still be hot after use. Avoid touching the
+        surface immediately after cooking. Handle with care!\n
+    - startTime: 65
+      endTime: 72.5
+      content: 8. This product does not contain refrigerants, foaming agents, or
+        harmful cleaning chemicals.\n
+    - startTime: 72.6
+      endTime: 80.4
+      content: 9. Do not immerse the entire appliance in water. Use a damp cloth
+        to clean and avoid strong chemical cleaners.\n
+    - startTime: 80.5
+      endTime: 84.3
+      content: 10. Keep liquids away from the power socket and plug.\n
+    - startTime: 84.4
+      endTime: 90.4
+      content: 11. Do not exceed the max water level in the inner pot, as boiling
+        water may overflow.\n
+    - startTime: 90.5
+      endTime: 97.4
+      content: 12. This appliance is intended for home use only. Do not use it for
+        commercial purposes.\n
+    - startTime: 97.5
+      endTime: 102
+      content: 13. When cooking or warming is complete, unplug the device.\n
+    - startTime: 102.1
+      endTime: 109.2
+      content: 14. If the power cord is damaged, please have it replaced by an authorized
+        service center or qualified personnel.\n
+    - startTime: 109.3
+      endTime: 116.3
+      content: 15. Ensure the water level is between the minimum (400ml) and maximum
+        line for safe operation.\n
+    - startTime: 116.4
+      endTime: 122
+      content: 16. Before closing the lid, check if the steam outlet is blocked by
+        any foreign object. \n
+  - language: 1
+    audioClip: {fileID: 8300000, guid: 5c1cb9636efc0124bb5f019b76939891, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 16.9
+      content: "1. \u6B64\u7535\u5668\u4E0D\u9002\u5408\u8FD9\u4E9B\u4EBA\u58EB\u4F7F\u7528:\u5C0F\u5B69,\u4F53\u529B\u5F31\u53CA\u611F\u5B98,\u7CBE\u795E\u4E0A\u6709\u969C\u788D,\u7F3A\u5C11\u7ECF\u9A8C\u53CA\u77E5\u8BC6\u8005;\u9664\u975E\u6709\u4EBA\u76D1\u7763\u6216\u6307\u793A\u5982\u4F55\u64CD\u4F5C,\u5E76\u8D1F\u8D23\u64CD\u4F5C\u4EBA\u7684\u5B89\u5168,\u5C0F\u5B69\u9700\u7D27\u5BC6\u5730\u76D1\u7763,\u6B64\u7535\u5668\u4E25\u7981\u88AB\u5C0F\u5B69\u5F53\u73A9\u5177\u73A9\u3002\\n"
+    - startTime: 17
+      endTime: 25.7
+      content: "2. \u5728\u63A5\u901A\u7535\u6E90\u7EBF\u4E4B\u524D,\u8BF7\u786E\u8BA4\u4EA7\u54C1\u7535\u538B\u4E0E\u7535\u6E90\u662F\u5426\u76F8\u540C,\u5C06\u63D2\u5934\u63D2\u5165\u9002\u5F53\u7684\u63D2\u5EA7\u4E0A,\u63D2\u5EA7\u5FC5\u987B\u6709\u63A5\u5730\u3002\\n"
+    - startTime: 25.8
+      endTime: 31.7
+      content: "3. \u4EA7\u54C1\u5E94\u6C34\u5E73\u6545\u5E73\u653E\u7A33,\u8BF7\u52FF\u5C06\u67E5\u8EAB\u76F4\u63A5\u653E\u5728\u706B\u7130\u4E0A\u52A0\u70ED\u3002\\n"
+    - startTime: 31.8
+      endTime: 38.1
+      content: "4.\u4EA7\u54C1\u4E0D\u4F7F\u7528\u65F6,\u5E94\u50A8\u5C5E\u4E8E\u901A\u98CE\u5E72\u71E5\u7684\u5730\u65B9,\u4EE5\u514D\u5185\u90E8\u7535\u5B50\u96F6\u4EF6\u53D7\u6F6E\u3002
+        \\n"
+    - startTime: 38.2
+      endTime: 46.1
+      content: "5. \u4EA7\u54C1\u5728\u4F7F\u7528\u65F6\u5185\u80C6\u548C\u5916\u58F3\u6E29\u5EA6\u4E0A\u5347,\u8BF7\u52FF\u7528\u624B\u6216\u8138\u76F4\u63A5\u9760\u8FD1\u6CF0\u6C7D\u7F6E\u51FA\u5904,\u4EE5\u514D\u70EB\u4F24\u3002
+        \\n"
+    - startTime: 46.2
+      endTime: 55.7
+      content: "6. \u672A\u51B7\u5374\u7684\u58F6\u8EAB\u5185\u80C6\u7EC4\u5E94\u653E\u7F6E\u4E8E\u5E73\u7A33,\u5E72\u71E5\u7684\u5730\u65B9,\u8BF7\u4E0D\u8981\u5728\u4E0D\u8010\u70ED\u7684\u7269\u4F53\u4E0A\u4F7F\u7528(\u5982\u5851\u80F6\u53F0\u5E03,\u68C9\u8D28\u5730\u6BEF\u7B49)\u3002
+        \\n"
+    - startTime: 55.8
+      endTime: 66.1
+      content: "7. \u4F7F\u7528\u540E,\u53D1\u70ED\u76D8\u8868\u9762\u4ECD\u6709\u4F59\u70ED,\u5728\u4F7F\u7528\u8FC7\u7A0B\u4E2D\u6216\u4F7F\u7528\u540E\u4E0D\u8981\u7ACB\u5373\u89E6\u63F4\u6B64\u7535\u5668\u7684\u8868\u9762\u548C\u4EFB\u4F55\u9AD8\u6E7F\u90E8\u4EF6\u3002
+        \u5C0F\u5FC3\u70EB! \\n"
+    - startTime: 66.2
+      endTime: 72
+      content: "8. \u672C\u4EA7\u54C1\u4E0D\u4F7F\u7528\u5236\u51B7\u5242\u5982\u6C27\u6C1F\u70C3(CFCs),\u6CE1\u6CAB\u5242\u53CA\u6E05\u6D01\u5242\u3002
+        \\n"
+    - startTime: 72.1
+      endTime: 82
+      content: "9. \u8BF7\u52FF\u5C06\u673A\u4F53\u6D78\u5165\u6C34\u4E2D\u6E05\u6D17,\u5426\u5219\u4F1A\u635F\u574F\u5185\u90E8\u7535\u5B50\u96F6\u4EF6,\u6E05\u6D01\u65F6\u5B9C\u7528\u6E7F\u5E03\u62B9\u64E6,\u8BF7\u52FF\u7528\u5316\u5B66\u5242\u6216\u786E\u6027\u6D17\u6DA4\u5242\u3002
+        \\n"
+    - startTime: 82.1
+      endTime: 85.8
+      content: "10. \u8B66\u544A:\u907F\u514D\u6DB2\u4F53\u6D4B\u5230\u7535\u6E90\u56FD\u5EA7\u53CA\u63D2\u5934\u3002
+        \\n"
+    - startTime: 85.9
+      endTime: 90.9
+      content: "11. \u8BF7\u52FF\u8D85\u8D8A\u5185\u80C6\u7684\u6700\u9AD8\u6C34\u4F4D\u7EBF,\u5426\u5219\u6CB8\u6C34\u6216\u4F1A\u6EA2\u51FA\u6765\u3002
+        \\n"
+    - startTime: 91
+      endTime: 96.4
+      content: "12. \u672C\u4EA7\u54C1\u9002\u7528\u4E8E\u4E00\u822C\u5BB6\u5EAD\u4F7F\u7528,\u8BF7\u52FF\u7528\u4E8E\u5546\u4E1A\u6216\u5176\u4ED6\u7528\u9014\u3002
+        \\n"
+    - startTime: 96.5
+      endTime: 101.4
+      content: "13. \u5F53\u4E0D\u518D\u9700\u8981\u7172\u716E\u6216\u4FDD\u6E29\u65F6,\u8BF7\u5148\u62D4\u4E0B\u7535\u6E90\u63D2\u5934\u3002
+        \\n"
+    - startTime: 101.5
+      endTime: 109.4
+      content: "14. \u5F53\u7535\u6E90\u7EBF\u635F\u574F\u65F6,\u8BF7\u9001\u5F80\u7EF4\u4FEE\u4E2D\u5FC3,\u6240\u6388\u6743\u7684\u7EF4\u4FEE\u4E2D\u5FC3\u6216\u62E5\u6709\u540C\u7B49\u6280\u672F\u7684\u4EBA\u58EB\u66FF\u6362\u3002
+        \\n"
+    - startTime: 109.5
+      endTime: 115.8
+      content: "15. \u653E\u5165\u7684\u6C34\u4E0D\u80FD\u4F4E\u4E8E\u6700\u4F4E\u6C34\u4F4D\u7EBF(400\u6BEB\u5347),\u4E5F\u4E0D\u8981\u8D85\u8FC7\u6700\u9AD8\u6C34\u4F4D\u7EBF\u3002
+        \\n"
+    - startTime: 115.9
+      endTime: 121
+      content: "16. \u76D6\u4E0A\u676F\u76D6\u4E4B\u524D\u68C0\u67E5\u676F\u76D6\u6392\u6C14\u5B54\u6709\u6CA1\u6709\u88AB\u5F02\u7269\u5835\u585E\u3002
+        \\n"
+  - language: 2
+    audioClip: {fileID: 8300000, guid: 279312fef51ac284da008bfc4509b5e6, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 16.1
+      content: 1. Peranti ini tidak sesuai digunakan oleh kanak-kanak, warga emas,
+        atau individu dengan kekurangan fizikal, deria, atau mental kecuali di bawah
+        pengawasan atau panduan orang yang bertanggungjawab. Jangan biarkan kanak-kanak
+        bermain dengan peranti ini.\n
+    - startTime: 16.2
+      endTime: 24.4
+      content: 2. Sebelum menyambung kuasa, pastikan voltan peranti sepadan dengan
+        sumber kuasa, dan gunakan soket yang mempunyai pembumian. \n
+    - startTime: 25.5
+      endTime: 31.4
+      content: 3. Letakkan peranti di atas permukaan rata dan stabil. Jangan letakkan
+        terus di atas api. \n
+    - startTime: 31.5
+      endTime: 39.2
+      content: 4. Simpan peranti di tempat yang kering dan berventilasi apabila tidak
+        digunakan, untuk mengelakkan kerosakan kelembapan. \n
+    - startTime: 39.3
+      endTime: 49
+      content: 5. Semasa penggunaan, badan luar dan bahagian dalam akan menjadi panas.
+        Jauhkan tangan dan muka dari lubang wap untuk mengelakkan melecur. \n
+    - startTime: 49.1
+      endTime: 62.3
+      content: 6. Selepas digunakan, letakkan peranti di permukaan tahan panas dan
+        stabil. Elakkan daripada meletakkannya di atas bahan lembut atau yang tidak
+        tahan panas seperti alas meja plastik atau permaidani.\n
+    - startTime: 62.4
+      endTime: 71.4
+      content: 7. Permukaan plat pemanas masih panas selepas digunakan. Jangan sentuh
+        terus selepas memasak. Berhati-hati! \n
+    - startTime: 71.5
+      endTime: 77.7
+      content: 8. Produk ini tidak mengandungi bahan penyejuk, agen buih, atau bahan
+        pencuci berbahaya. \n
+    - startTime: 77.8
+      endTime: 86.6
+      content: 9. Jangan celup keseluruhan peranti dalam air. Bersihkan dengan kain
+        lembap dan elakkan penggunaan bahan pencuci kimia yang kuat. \n
+    - startTime: 86.7
+      endTime: 91
+      content: 10. Elakkan cecair daripada terkena soket dan palam kuasa. \n
+    - startTime: 91.1
+      endTime: 98
+      content: 11. Jangan melebihi had aras air maksimum di dalam periuk, kerana
+        air mendidih boleh melimpah keluar. \n
+    - startTime: 98.1
+      endTime: 104.8
+      content: 12. Produk ini hanya untuk kegunaan rumah. Jangan gunakan untuk tujuan
+        komersial. \n
+    - startTime: 104.9
+      endTime: 109.6
+      content: 13. Selepas memasak atau memanaskan, cabut palam kuasa. \n
+    - startTime: 109.7
+      endTime: 116.7
+      content: 14. Jika kord kuasa rosak, sila gantikan di pusat servis sah atau
+        dengan bantuan pakar teknikal. \n
+    - startTime: 116.8
+      endTime: 125.2
+      content: 15. Pastikan aras air tidak kurang daripada 400ml dan tidak melebihi
+        garis maksimum untuk operasi yang selamat. \n
+    - startTime: 125.3
+      endTime: 131
+      content: 16. Sebelum menutup penutup, periksa sama ada lubang wap tersumbat
+        dengan objek asing. \n

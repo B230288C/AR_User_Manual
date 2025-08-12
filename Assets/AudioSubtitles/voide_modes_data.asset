@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89eec3262b3d8be489184aea42024ef6, type: 3}
+  m_Name: voide_modes_data
+  m_EditorClassIdentifier: 
+  localizedSubtitles:
+  - language: 0
+    audioClip: {fileID: 8300000, guid: 0b6eafbcfb952ee4eba7471c1bc5c085, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 18.9
+      content: <b>Function/Cancel</b>\nAfter powering on, the buzzer beeps once,
+        the screen lights up for about 1 second, then displays "---", entering standby
+        mode.\n Touch the middle "Function/Cancel" button to select the desired function.
+        During operation, touch again to cancel and return to standby mode.\n\n
+    - startTime: 19
+      endTime: 38.4
+      content: <b>Keep Warm</b>\nIn standby mode, touch the right "Keep Warm" button
+        to set the temperature.\n Once set, the indicator light blinks. If no other
+        operation is performed, the keep-warm mode starts automatically after 3 seconds.
+        The light will stay on, and the keep-warm duration is 5 hours.\n\n
+    - startTime: 38.5
+      endTime: 75.7
+      content: '<b>Preset/Timer</b>\nIn standby mode, touch the left "Preset/Timer"
+        button to enter the preset mode. The initial time is 30 minutes and increases
+        by 30 minutes with each press, up to 12 hours.\n After setting the time,
+        press the middle "Function/Cancel" button to choose a function. The appliance
+        will start automatically at the preset time.\n When the function light is
+        blinking, you can still adjust the working duration using the left button.\n
+        Example: To cook porridge in 1 hour, set the time to 1:00 using the "Preset/Timer"
+        button, then select the "Porridge" function.\n\n'
+    - startTime: 75.8
+      endTime: 101
+      content: '<b>Display Status</b>\n\nStandby Mode: After powering on, the screen
+        displays "---".\n Working Mode: The corresponding function light stays on,
+        and the screen shows the current temperature and remaining time.\n Preset
+        Mode: The function light is on, the screen shows the countdown, and the unit
+        starts heating when the countdown ends.\n End of Work: After completion,
+        the unit automatically switches to keep-warm mode.\n'
+  - language: 1
+    audioClip: {fileID: 8300000, guid: a0d5f327815e20f4ca2ce58b5080cd10, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 17
+      content: "<b>\u529F\u80FD/\u53D6\u6D88(Function/Cancel)</b>\\n\u63A5\u901A\u7535\u6E90\u540E,\u8702\u9E23\u5668\"\u6EF4\"\u4E00\u58F0,\u663E\u793A\u5C4F\u5168\u4EAE\u7EA61\u79D2\u540E\u663E\u793A\"---\",\u8FDB\u5165\u5F85\u673A\u72B6\u6001\u3002\\n
+        \u89E6\u6478\u4E2D\u95F4\u7684\"\u529F\u80FD/\u53D6\u6D88(Function/Cancel)\"\u6309\u94AE\u53EF\u9009\u62E9\u6240\u9700\u529F\u80FD,\u5DE5\u4F5C\u8FC7\u7A0B\u4E2D\u518D\u6B21\u89E6\u6478\u53EF\u53D6\u6D88\u64CD\u4F5C\u5E76\u8FD4\u56DE\u5F85\u673A\u72B6\u6001\u3002\\n\\n"
+    - startTime: 17.1
+      endTime: 31.3
+      content: "<b>\u4FDD\u6E29(Keep Warm)</b>\\n\u5728\u5F85\u673A\u72B6\u6001\u4E0B,\u89E6\u6478\u53F3\u8FB9\u7684\"\u4FDD\u6E29(keep
+        warm)\"\u6309\u94AE\u53EF\u8BBE\u5B9A\u4FDD\u6E29\u6E29\u5EA6\u3002\\n \u8BBE\u5B9A\u540E\u6307\u793A\u706F\u95EA\u70C1,\u82E5\u65E0\u5176\u4ED6\u64CD\u4F5C,3\u79D2\u540E\u81EA\u52A8\u5F00\u59CB\u4FDD\u6E29,\u6307\u793A\u706F\u53D8\u4E3A\u5E38\u4EAE,\u4FDD\u6E29\u65F6\u957F\u4E3A5\u5C0F\u65F6\u3002\\n\\n"
+    - startTime: 31.4
+      endTime: 61.1
+      content: "<b>\u9884\u7EA6/\u5B9A\u65F6(Reserve Timer)</b>\\n\u5F85\u673A\u72B6\u6001\u4E0B,\u89E6\u6478\u5DE6\u4FA7\"\u9884\u7EA6/\u5B9A\u65F6(Reserve
+        Timer)\"\u6309\u94AE\u8FDB\u5165\u9884\u7EA6\u6A21\u5F0F,\u521D\u59CB\u4E3A30\u5206\u949F,\u6BCF\u6B21\u70B9\u51FB\u9012\u589E30\u5206\u949F,\u6700\u591A12\u5C0F\u65F6\u3002\\n
+        \u8BBE\u5B9A\u597D\u9884\u7EA6\u65F6\u95F4\u540E,\u6309\u4E2D\"\u529F\u80FD/\u53D6\u6D88(Function/Canel)\"\u6309\u94AE\u9009\u62E9\u529F\u80FD,\u5373\u53EF\u5728\u8BBE\u5B9A\u65F6\u95F4\u540E\u81EA\u52A8\u542F\u52A8\u3002\\n
+        \u529F\u80FD\u706F\u95EA\u70C1\u65F6,\u4ECD\u53EF\u901A\u8FC7\u5DE6\u4FA7\u6309\u94AE\u8C03\u6574\u5DE5\u4F5C\u65F6\u957F\u3002\\n
+        \u4F8B\u5982:\u8981\u57281\u5C0F\u65F6\u540E\u7172\u7CA5,\u5148\u901A\u8FC7\u70B9\u51FB\"\u9884\u7EA6/\u5B9A\u65F6(Reserve/Timer)\"\u6309\u94AE\u8BBE\u5B9A1:00,\u518D\u9009\u62E9\"\u7172\u7CA5(Congee)\"\u529F\u80FD\u5373\u53EF\u3002\\n\\n"
+    - startTime: 61.2
+      endTime: 81.4
+      content: "<b>\u663E\u793A\u5C4F\u72B6\u6001</b>\\n\\n\u5F85\u673A\u72B6\u6001:\u63A5\u901A\u7535\u6E90\u540E,\u663E\u793A\u5C4F\u663E\u793A\"---\"\u3002\\n
+        \u5DE5\u4F5C\u72B6\u6001:\u76F8\u5E94\u529F\u80FD\u706F\u5E38\u4EAE,\u663E\u793A\u5C4F\u663E\u793A\u5F53\u524D\u6E29\u5EA6\u4E0E\u5269\u4F59\u65F6\u95F4\u3002\\n
+        \u9884\u7EA6\u6A21\u5F0F:\u529F\u80FD\u706F\u4EAE,\u5C4F\u5E55\u663E\u793A\u5012\u8BA1\u65F6,\u5012\u8BA1\u65F6\u7ED3\u675F\u540E\u81EA\u52A8\u542F\u52A8\u52A0\u70ED\u3002\\n
+        \u5DE5\u4F5C\u7ED3\u675F:\u7A0B\u5E8F\u7ED3\u675F\u540E\u81EA\u52A8\u8FDB\u5165\u4FDD\u6E29\u72B6\u6001\u3002\\n"
+  - language: 2
+    audioClip: {fileID: 8300000, guid: 4553ba9f8fc006543b20266b059563dd, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 25.2
+      content: <b>Fungsi/Batal(Function/Cancel)</b>\nApabila kuasa dihidupkan, penggera
+        berbunyi "bip" sekali, paparan menyala selama kira-kira 1 saat, kemudian
+        memaparkan "---", memasuki mod siap sedia.\n Sentuh butang "Fungsi/Batal(Function/Cancel)"
+        di tengah untuk memilih fungsi yang dikehendaki. Semasa beroperasi, sentuh
+        semula untuk membatalkan dan kembali ke mod siap sedia.\n\n
+    - startTime: 25.3
+      endTime: 50.2
+      content: <b>Penjagaan Suhu(Keep Warm)</b>\nDalam mod siap sedia, sentuh butang
+        "Penjagaan Suhu(Keep Warm)" di sebelah kanan untuk menetapkan suhu.\n Selepas
+        ditetapkan, lampu penunjuk akan berkelip. Jika tiada operasi lain dilakukan,
+        mod penjagaan suhu akan bermula secara automatik selepas 3 saat. Lampu akan
+        menyala tetap, dan tempoh penjagaan suhu ialah 5 jam.\n\n
+    - startTime: 50.3
+      endTime: 97.2
+      content: '<b>Tempahan/Masa(Reserve/Timer)</b>\nDalam mod siap sedia, sentuh
+        butang "Tempahan/Masa(Reserve/Timer)" di sebelah kiri untuk masuk ke mod
+        tempahan. Masa awal ialah 30 minit dan meningkat 30 minit setiap kali ditekan,
+        sehingga maksimum 12 jam.\n Selepas masa ditetapkan, tekan butang "Fungsi/Batal(Function/Cancel)"
+        di tengah untuk memilih fungsi. Peranti akan mula berfungsi secara automatik
+        pada masa yang ditetapkan.\n Apabila lampu fungsi berkelip, anda masih boleh
+        melaraskan tempoh kerja menggunakan butang kiri.\n Contoh: Untuk memasak
+        bubur selepas 1 jam, tetapkan masa kepada 1:00 menggunakan butang "Tempahan/Masa(Reserve/Timer)",
+        kemudian pilih fungsi "Bubur(Congee)".\n\n'
+    - startTime: 97.3
+      endTime: 127
+      content: '<b>Status Paparan</b>\n\nMod Siap Sedia: Selepas kuasa dihidupkan,
+        paparan menunjukkan "---".\n Mod Operasi: Lampu fungsi yang sepadan menyala
+        tetap, dan paparan menunjukkan suhu semasa dan masa baki.\n Mod Tempahan:
+        Lampu fungsi menyala, paparan menunjukkan undur masa, dan peranti mula memanaskan
+        apabila masa tamat.\n Tamat Operasi: Selepas selesai, peranti akan masuk
+        ke mod penjagaan suhu secara automatik.\n'

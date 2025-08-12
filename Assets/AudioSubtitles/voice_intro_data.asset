@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89eec3262b3d8be489184aea42024ef6, type: 3}
+  m_Name: voice_intro_data
+  m_EditorClassIdentifier: 
+  localizedSubtitles:
+  - language: 0
+    audioClip: {fileID: 8300000, guid: 9d5445e6718d9e545bba5a95b07cecbb, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 4
+      content: "Khind MTK700 Smart Cooker has a capacity of 0.7\u202FL."
+    - startTime: 5
+      endTime: 9
+      content: The inner pot is made of food-grade 304 stainless steel.
+    - startTime: 10
+      endTime: 13
+      content: it is equipped with precise timer and keep-warm functions.
+    - startTime: 14
+      endTime: 19
+      content: The soft-touch control panel and digital LED display make operation
+        intuitive and user-friendly.
+    - startTime: 20
+      endTime: 22
+      content: A foldable handle makes it easy to carry.
+    - startTime: 23
+      endTime: 28
+      content: It supports multiple cooking modes such as stew, slow cook, boil water,
+        and porridge.
+  - language: 1
+    audioClip: {fileID: 8300000, guid: 2dfb99602a8d71c41a43c79fba3ecb1f, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 3.2
+      content: "Khind MTK700 \u667A\u80FD\u7535\u9505\u5BB9\u91CF 0.7\u202FL,"
+    - startTime: 3.4
+      endTime: 8
+      content: "\u5185\u80C6\u91C7\u7528\u98DF\u54C1\u7EA7 304 \u4E0D\u9508\u94A2,\u914D\u5907\u7CBE\u51C6\u5B9A\u65F6\u548C\u4FDD\u6E29\u529F\u80FD\u3002"
+    - startTime: 9
+      endTime: 13
+      content: "\u8F6F\u89E6\u63A7\u9762\u677F\u4E0E\u6570\u7801 LED \u663E\u793A\u5C4F,\u64CD\u4F5C\u76F4\u89C2\u6613\u7528\u3002"
+    - startTime: 14
+      endTime: 20
+      content: "\u6298\u53E0\u624B\u67C4\u4FBF\u4E8E\u643A\u5E26,\u5177\u5907\u7096\u716E,\u6162\u7096,\u70E7\u6C34,\u716E\u7CA5\u7B49\u591A\u79CD\u70F9\u996A\u6A21\u5F0F\u3002"
+  - language: 2
+    audioClip: {fileID: 8300000, guid: a488b97e78520fa4a86b1cf60c6e9c1b, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 7.4
+      content: "Khind MTK700 Periuk Pintar mempunyai kapasiti sebanyak 0.7\u202FL,"
+    - startTime: 7.8
+      endTime: 10
+      content: periuk dalaman diperbuat daripada keluli tahan karat gred makanan
+        304.
+    - startTime: 11
+      endTime: 21
+      content: Dilengkapi dengan fungsi pemasa yang tepat dan fungsi kekal panas.
+        Panel sentuh lembut dan paparan LED digital menjadikan operasi mudah dan
+        mesra pengguna.
+    - startTime: 22
+      endTime: 28
+      content: Pemegang boleh lipat memudahkan untuk dibawa. Menyokong pelbagai mod
+        memasak seperti reneh, masak perlahan, didih air dan bubur.

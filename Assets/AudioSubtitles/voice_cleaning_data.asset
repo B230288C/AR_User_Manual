@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89eec3262b3d8be489184aea42024ef6, type: 3}
+  m_Name: voice_cleaning_data
+  m_EditorClassIdentifier: 
+  localizedSubtitles:
+  - language: 0
+    audioClip: {fileID: 8300000, guid: 0b5ae7cf63a3e80409dd0d0201407390, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 8.2
+      content: <b>Warning</b>\nDo not immerse the entire cooker in water or splash
+        it with water to avoid the risk of electric shock and damage.\n\n
+    - startTime: 8.3
+      endTime: 19.4
+      content: <b>Before First Use</b>\nFill with water up to the maximum level,
+        boil, then pour it out and rinse with cold water, repeat this process twice
+        to remove any manufacturing residues.\n\n
+    - startTime: 19.5
+      endTime: 31.7
+      content: <b>Cleaning the Inner Pot and Lid</b>\nAfter each use, clean the inner
+        pot and lid with a sponge and mild detergent, avoid getting the power socket
+        wet. After washing, wipe dry with a cloth.\n\n
+    - startTime: 31.8
+      endTime: 48.4
+      content: "<b>Cleaning the Body</b>\\nWipe the surface of the cooker with a
+        soft cloth. For stubborn dirt, use water below 50\xB0C mixed with mild detergent,
+        do not use petrol, thinner, solvent, or any corrosive substances and never
+        immerse the whole cooker in water.\\n\\n"
+    - startTime: 48.5
+      endTime: 55.5
+      content: <b>Descaling</b>\nAfter long-term use, mineral deposits may build
+        up at the bottom, clean as follows:\n\n
+    - startTime: 55.6
+      endTime: 62.1
+      content: 1. Fill with water and add a few drops of white vinegar or citric
+        acid, boil using the "Hot Water" function.\n
+    - startTime: 62.2
+      endTime: 66.7
+      content: 2. After boiling, unplug and let the solution soak overnight.\n
+    - startTime: 66.8
+      endTime: 71.6
+      content: 3. Pour out the mixture and rinse thoroughly. \n
+    - startTime: 71.7
+      endTime: 77.8
+      content: 4. Fill with clean water, boil, and discard, repeat until there is
+        no vinegar or sour smell. \n
+    - startTime: 77.9
+      endTime: 82.2
+      content: '5. Make sure all electrical parts are completely dry before using
+        again. '
+  - language: 1
+    audioClip: {fileID: 8300000, guid: 8c059d156f88d4f429fa34e0b1bbbd5c, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 6.6
+      content: "<b>\u8B66\u544A</b>\\n\u8BF7\u52FF\u5C06\u7535\u7096\u676F\u6574\u673A\u6D78\u5165\u6C34\u4E2D\u6216\u6DCB\u6E7F,\u4EE5\u9632\u89E6\u7535\u548C\u635F\u574F\u3002\\n\\n"
+    - startTime: 6.7
+      endTime: 15.7
+      content: "<b>\u7B2C\u4E00\u6B21\u4F7F\u7528\u524D</b>\\n\u52A0\u6C34\u81F3\u6700\u9AD8\u6C34\u4F4D,\u716E\u6CB8\u540E\u5012\u6389\u5E76\u7528\u51B7\u6C34\u6E05\u6D17,\u91CD\u590D\u6B64\u8FC7\u7A0B\u4E24\u6B21,\u4EE5\u53BB\u9664\u5236\u9020\u6B8B\u7559\u3002\\n\\n"
+    - startTime: 15.8
+      endTime: 27.4
+      content: "<b>\u6E05\u6D01\u5185\u80C6\u4E0E\u76D6\u5B50</b>\\n\u6BCF\u6B21\u4F7F\u7528\u540E,\u53EF\u7528\u6D77\u7EF5\u548C\u4E2D\u6027\u6E05\u6D01\u5242\u6E05\u6D17\u5185\u80C6\u548C\u76D6\u5B50\u3002\u8BF7\u907F\u514D\u7535\u6E90\u63D2\u53E3\u8FDB\u6C34,\u6E05\u6D17\u540E\u7528\u5E72\u5E03\u64E6\u5E72\u3002\\n\\n"
+    - startTime: 27.5
+      endTime: 42.7
+      content: "<b>\u6E05\u6D01\u673A\u8EAB</b>\\n\u4F7F\u7528\u8F6F\u5E03\u64E6\u62ED\u673A\u8EAB\u3002\u5982\u6C61\u6E0D\u4E25\u91CD,\u53EF\u7528\u4F4E\u4E8E50\xB0C\u7684\u6E29\u6C34\u52A0\u4E2D\u6027\u6D17\u6DA4\u5242\u6E05\u6D01,\u5207\u52FF\u4F7F\u7528\u6C7D\u6CB9,\u5929\u90A3\u6C34,\u7A00\u91CA\u5242\u7B49\u8150\u8680\u6027\u7269\u8D28,\u4E5F\u4E0D\u8981\u5C06\u6574\u673A\u653E\u5165\u6C34\u4E2D\u3002\\n\\n"
+    - startTime: 42.8
+      endTime: 48.8
+      content: "<b>\u6E05\u9664\u6C34\u57A2</b>\\n\u957F\u65F6\u95F4\u4F7F\u7528\u540E,\u676F\u5E95\u53EF\u80FD\u51FA\u73B0\u6C34\u57A2,\u8BF7\u6309\u4EE5\u4E0B\u6B65\u9AA4\u5904\u7406:\\n\\n"
+    - startTime: 48.9
+      endTime: 53.8
+      content: "1. \u52A0\u6C34\u5E76\u6EF4\u5165\u5C11\u8BB8\u767D\u918B\u6216\u67E0\u6AAC\u9178,\u542F\u52A8\u201C\u70ED\u6C34\u201D\u529F\u80FD\u716E\u6CB8\u3002\\n"
+    - startTime: 53.9
+      endTime: 57.6
+      content: "2. \u716E\u6CB8\u540E\u65AD\u7535,\u8BA9\u6DF7\u5408\u6DB2\u6D78\u6CE1\u4E00\u591C\u3002\\n"
+    - startTime: 57.7
+      endTime: 60.8
+      content: "3. \u5012\u51FA\u6DF7\u5408\u6DB2,\u5F7B\u5E95\u51B2\u6D17\u5E72\u51C0\u3002\\n"
+    - startTime: 60.9
+      endTime: 67.1
+      content: "4. \u7528\u6E05\u6C34\u716E\u6CB8\u4E00\u6B21\u5E76\u5012\u51FA,\u5982\u6709\u5F02\u5473\u53EF\u91CD\u590D\u6B65\u9AA4,\u76F4\u81F3\u65E0\u9178\u5473\u6B8B\u7559\u3002\\n"
+    - startTime: 67.2
+      endTime: 70.2
+      content: "5. \u786E\u4FDD\u7535\u6E90\u90E8\u4F4D\u5B8C\u5168\u5E72\u900F\u540E\u518D\u4F7F\u7528\u3002"
+  - language: 2
+    audioClip: {fileID: 8300000, guid: 43ae37f06b1c6a04a8f32917797e18c8, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 9.7
+      content: <b>Amaran</b>\nJangan rendam seluruh cawan elektrik serbaguna ke dalam
+        air atau percikkan air padanya untuk mengelakkan kejutan elektrik dan kerosakan.\n\n
+    - startTime: 9.8
+      endTime: 21.8
+      content: <b>Sebelum Penggunaan Pertama</b>\nIsikan air sehingga paras maksimum,
+        didihkan, kemudian buang air tersebut dan bilas dengan air sejuk, ulang dua
+        kali untuk menanggalkan sisa kilang.\n\n
+    - startTime: 21.9
+      endTime: 35.7
+      content: <b>Pembersihan Periuk Dalam dan Penutup</b>\nSelepas setiap penggunaan,
+        bersihkan periuk dalam dan penutup dengan span dan pencuci yang lembut. Elakkan
+        air masuk ke dalam soket kuasa, lap kering selepas dibersihkan.\n\n
+    - startTime: 35.8
+      endTime: 55
+      content: "<b>Pembersihan Badan Produk</b>\\nLap permukaan luar dengan kain
+        lembut. Jika terlalu kotor, gunakan air kurang daripada 50\xB0C yang dicampur
+        pencuci lembut, jangan guna petrol, thinner, pelarut atau bahan yang boleh
+        merosakkan permukaan dan jangan rendam keseluruhan produk ke dalam air.\\n\\n"
+    - startTime: 55.1
+      endTime: 63.4
+      content: <b>Penyingkiran Skala Air</b>\nSetelah digunakan lama, mungkin ada
+        mendapan mineral di dasar periuk, ikuti langkah berikut:\n\n
+    - startTime: 63.5
+      endTime: 71.3
+      content: "1. Isikan air dan tambahkan beberapa titis cuka putih atau asid sitrik,
+        didihkan dengan fungsi \u201CAir Panas\u201D.\\n"
+    - startTime: 71.4
+      endTime: 76.8
+      content: 2. Selepas mendidih, cabut palam dan biarkan larutan direndam semalaman.\n
+    - startTime: 76.9
+      endTime: 80.4
+      content: 3. Buang larutan dan bilas dengan bersih.\n
+    - startTime: 80.5
+      endTime: 87.4
+      content: 4. Isikan air bersih, didihkan dan buang, ulang beberapa kali sehingga
+        tiada bau cuka atau masam.\n
+    - startTime: 87.5
+      endTime: 92.2
+      content: 5. Pastikan semua bahagian elektrik benar-benar kering sebelum digunakan
+        semula.

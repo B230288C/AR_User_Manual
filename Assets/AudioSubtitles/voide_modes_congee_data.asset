@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89eec3262b3d8be489184aea42024ef6, type: 3}
+  m_Name: voide_modes_congee_data
+  m_EditorClassIdentifier: 
+  localizedSubtitles:
+  - language: 0
+    audioClip: {fileID: 8300000, guid: e81a4c19c0e16fc41af361a26f522a57, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 17
+      content: "<b>Congee</b>: Add around 70g of ingredients and fill water to the
+        max line, connect to power, press \u201CFunction/Cancel\u201D to select \u201CCongee\u201D.
+        Heats to 100\u2103 and cooks for 35 minutes, then keeps warm at 60\u2103
+        for 5 hours before standby. "
+  - language: 1
+    audioClip: {fileID: 8300000, guid: 3030046fdb6d22f4a949d8c1ad8cd192, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 16
+      content: "<b>\u7172\u7CA5(Congee)</b>: \u52A0\u5165\u98DF\u6750\u4E0E\u6E05\u6C34(\u7EA670\u514B,\u6C34\u81F3\u6700\u9AD8\u6C34\u4F4D\u7EBF),\u63A5\u901A\u7535\u6E90,\u6309\"\u529F\u80FD/\u53D6\u6D88(Function/Cancel)\"\u952E,\u9009\u62E9\"\u7172\u7CA5(Congee)\"\u529F\u80FD,\u52A0\u70ED\u81F3100\u2103\u540E,\u6301\u7EED\u52A0\u70ED35\u5206\u949F,\u4EE560\u2103\u4FDD\u6E295\u5C0F\u65F6,\u8FD4\u56DE\u5F85\u673A\u3002 "
+  - language: 2
+    audioClip: {fileID: 8300000, guid: 1d92f7b9ad2d2ac41a9cd3513869578a, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 21
+      content: "<b>Bubur(Congee)</b>: Masukkan kira-kira 70g bahan dan air hingga
+        garisan maksimum, sambungkan kuasa, tekan \"Fungsi/Batal(Function/Cancel)\"
+        dan pilih \"Bubur(Congee)\". Dipanaskan ke 100\u2103 dan dimasak selama 35
+        minit, kemudian kekal panas pada 60\u2103 selama 5 jam sebelum kembali ke
+        mod siap sedia. "

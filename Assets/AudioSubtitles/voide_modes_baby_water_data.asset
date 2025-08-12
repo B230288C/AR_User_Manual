@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89eec3262b3d8be489184aea42024ef6, type: 3}
+  m_Name: voide_modes_baby_water_data
+  m_EditorClassIdentifier: 
+  localizedSubtitles:
+  - language: 0
+    audioClip: {fileID: 8300000, guid: 30464c2d980951047aad850e18af2a7b, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 21
+      content: "<b>Baby Water</b>: Add clean water, connect to power, press \u201CFunction/Cancel\u201D
+        to select \u201CBaby Water\u201D. Heats to 100\u2103, boils for 2 minutes,
+        then cools to 42\u2103. After 3 beeps, the water is ready to use. Keeps warm
+        for 24 hours before standby. "
+  - language: 1
+    audioClip: {fileID: 8300000, guid: 2592db19215b12545988877072b23af1, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 16
+      content: "<b>\u5A74\u513F\u7528\u6C34(Baby Water)</b>: \u6CE8\u5165\u6E05\u6C34,\u63A5\u901A\u7535\u6E90,\u6309\"\u529F\u80FD/\u53D6\u6D88(Function/Cancel)\"\u952E,\u9009\u62E9\"\u5A74\u513F\u7528\u6C34(Baby
+        Water)\"\u529F\u80FD,\u52A0\u70ED\u5230100\u2103\u540E,\u5012\u8BA1\u65F6\u6CB8\u817E2\u5206\u949F,\u6E29\u5EA6\u4E0B\u964D\u523042\xB0C\u540E,\u8702\u9E23\u4E09\u58F0\u540E\u4F7F\u7528,\u4FDD\u6E2924\u5C0F\u65F6,\u8FD4\u56DE\u5F85\u673A\u3002 "
+  - language: 2
+    audioClip: {fileID: 8300000, guid: dde93fd1df640bf4bbe01bf960e47aa4, type: 3}
+    subtitles:
+    - startTime: 0
+      endTime: 24
+      content: "<b>Air Bayi(Baby Water)</b>: Isikan air bersih, sambungkan kuasa,
+        tekan \"Fungsi/Batal(Function/Cancel)\" dan pilih \"Air Bayi(Baby Water)\".
+        Dipanaskan hingga 100\u2103, mendidih selama 2 minit, kemudian menyejuk ke
+        42\u2103. Selepas tiga bunyi bip, air boleh digunakan. Kekal panas selama
+        24 jam sebelum kembali ke mod siap sedia."
